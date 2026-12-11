@@ -1,0 +1,11 @@
+# Barber Exclusive
+
+Barber Exclusive es una barbería: corte, arreglo de barba, afeitado clásico y estilo, combinables en una misma visita. Las citas se reservan por WhatsApp, sin llamadas ni registros: la página abre el chat con el mensaje ya escrito y la cita se acuerda por ese mismo chat.
+
+Esta página es una demo creada por JP Solutions, no la página oficial del local. La dirección (Centro Comercial Santa Fe, Av. José María Vargas, Caracas 1080) es un dato de muestra de la demo. Las reseñas visibles son de prueba y se reemplazan por las reales del local. No se publican precios ni horarios.
+
+Servicios: corte, arreglo de barba, afeitado clásico, estilo.
+Reservas: https://wa.me/jpsolutions (WhatsApp de JP Solutions).
+JP Solutions: https://www.jpsolutions.online — Instagram @jpsolutions_ai.
+
+Contenido completo: llms-full.txt
